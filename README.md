@@ -1,15 +1,18 @@
-# Hello, my name is Eduardo Guimarães!
+# Olá, eu sou o Eduardo Guimarães
 
-### About Me:
+Estudante de Ciência da Computação na UCDB, em Campo Grande/MS.
+Trabalho com suporte de TI, web e automações com IA,
+e tenho interesse em segurança da informação.
 
-- 20 yo.
-- 🧑‍🎓 Computer science student at the Dom Bosco Catholic University.
+## Projeto em destaque
+**[Ruralshop](https://www.ruralshopcg.com.br)**: site e painel
+administrativo desenvolvidos do zero, com apoio do Claude Code.
+- Catálogo com mais de 1.800 produtos
+- Login em duas etapas, regras de acesso e auditoria
+- Nota 100 no PageSpeed Insights
 
- 
+## Ferramentas
+Supabase · Vercel · Claude Code · VirtualBox · VMware · Git
 
- 
-<div> 
-  <a href="https://instagram.com/ed.guimaraes" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/edgms/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-</div>
+## Contato
+edubolflint@gmail.com
