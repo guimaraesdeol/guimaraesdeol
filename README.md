@@ -11,8 +11,6 @@ administrativo desenvolvidos do zero, com apoio do Claude Code.
 - Login em duas etapas, regras de acesso e auditoria
 - Nota 100 no PageSpeed Insights
 
-## Ferramentas
-Supabase · Vercel · Claude Code · VirtualBox · VMware · Git
 
 ## Contato
 edubolflint@gmail.com
